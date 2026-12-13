@@ -3,3 +3,4 @@
 2026-12-12 22:09:40 validate records 21518
 2026-12-14 00:06:40 rework report 19894
 2026-12-14 02:59:58 tweak overview again 21041
+2026-12-14 04:10:10 format values for consistency 2756
