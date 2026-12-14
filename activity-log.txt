@@ -7,3 +7,4 @@
 2026-12-14 06:00:54 tweak readme 7897
 2026-12-14 07:42:10 correct overview 21010
 2026-12-14 11:53:18 organize text for clarity 21869
+2026-12-14 14:21:46 streamline details 12668
