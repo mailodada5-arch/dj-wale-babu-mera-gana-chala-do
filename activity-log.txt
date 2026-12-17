@@ -38,3 +38,4 @@
 2026-12-17 07:54:05 correct text again 6990
 2026-12-17 12:57:24 improve structure a bit 6665
 2026-12-17 15:50:13 tidy wording for consistency 19272
+2026-12-17 16:46:01 correct changelog 7553
