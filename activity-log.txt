@@ -40,3 +40,4 @@
 2026-12-17 15:50:13 tidy wording for consistency 19272
 2026-12-17 16:46:01 correct changelog 7553
 2026-12-17 19:58:12 reorder template 1149
+2026-12-17 20:50:56 standardize descriptions 17974
