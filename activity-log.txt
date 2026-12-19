@@ -46,3 +46,4 @@
 2026-12-18 17:41:33 adjust tasks for clarity 30860
 2026-12-18 20:48:53 clean up naming again 12071
 2026-12-19 02:38:41 rework data 17610
+2026-12-19 14:41:07 document cache 13188
