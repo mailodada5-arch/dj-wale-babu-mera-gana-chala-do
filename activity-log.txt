@@ -78,3 +78,4 @@
 2026-12-22 18:56:38 format layout for consistency 18403
 2026-12-22 20:02:00 document overview for clarity 22292
 2026-12-22 20:53:37 streamline tasks 22257
+2026-12-22 21:50:09 tweak details again 6490
