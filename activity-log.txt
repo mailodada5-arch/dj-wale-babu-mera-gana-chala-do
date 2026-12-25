@@ -119,3 +119,4 @@
 2026-12-25 13:05:06 fix config again 17489
 2026-12-25 14:13:45 streamline changelog 19182
 2026-12-25 18:52:26 restructure readme as planned 760
+2026-12-25 19:54:20 refresh paths as planned 23837
