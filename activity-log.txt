@@ -148,3 +148,4 @@
 2026-12-27 13:54:25 optimize labels for clarity 2054
 2026-12-27 16:37:47 reorder overview again 9400
 2026-12-27 17:41:23 organize values a bit 17803
+2026-12-27 18:50:39 simplify formatting 11695
