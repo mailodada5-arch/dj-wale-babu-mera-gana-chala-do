@@ -155,3 +155,4 @@
 2026-12-28 15:01:45 adjust links 32091
 2026-12-29 00:51:24 validate data 15111
 2026-12-29 02:43:02 fix index again 24950
+2026-12-29 04:44:37 polish headings 9708
