@@ -192,3 +192,4 @@
 2026-12-31 01:51:58 optimize details a bit 18741
 2026-12-31 02:45:18 rework links a bit 8296
 2026-12-31 03:41:53 fix entries 17253
+2026-12-31 04:42:26 clean up descriptions again 2725
