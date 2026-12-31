@@ -205,3 +205,4 @@
 2026-12-31 15:51:59 restructure paths 6360
 2026-12-31 16:50:43 reorder comments a bit 21054
 2026-12-31 17:45:43 adjust checklist 15260
+2026-12-31 18:54:53 streamline links as planned 15322
