@@ -204,3 +204,4 @@
 2026-12-31 14:53:28 align structure again 31489
 2026-12-31 15:51:59 restructure paths 6360
 2026-12-31 16:50:43 reorder comments a bit 21054
+2026-12-31 17:45:43 adjust checklist 15260
