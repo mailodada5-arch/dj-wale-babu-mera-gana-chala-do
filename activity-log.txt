@@ -216,3 +216,4 @@
 2027-01-01 23:37:59 update readme 21862
 2027-01-02 07:56:18 restructure structure as planned 19307
 2027-01-02 09:47:35 revise text 18453
+2027-01-02 11:43:52 restructure examples 2132
